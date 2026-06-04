@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diário</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+<style>
+* { margin: 0; padding: 0; }
+body { font-family: sans-serif; }
+
+.tela { display: none; height: 100vh; width: 100%; }
+.ativa { display: block; }
+
+/* TELA 1 */
+#tela1 {
+    background: linear-gradient(#030510, #0a0d1a, #151530);
+    text-align: center;
+    padding-top: 25vh;
+}
+
+.lua {
+    width: 80px;
+    height: 80px;
+    background: #f5e6a3;
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    box-shadow: 0 0 40px #f5e6a3;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 40px;
+    padding: 0 20px;
+}
+
+.botao {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    background: #ffd700;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* PÁGINAS */
+.pagina {
+    background: #f5f0e1;
+    padding: 30px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    overflow-y: auto;
+    height: 85vh;
+}
+
+.data {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.6rem;
+    color: #4a1a1a;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #4a1a1a;
+    padding-bottom: 10px;
+}
+
+.texto {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.4rem;
+    line-height: 1.9;
+    color: #333;
+}
+
+.texto p { margin-bottom: 18px; }
+
+.nav {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+}
+
+.btn-nav {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.prox { background: #2a6a2a; color: white; }
+.voltar { background: #4a1a1a; color: white; }
+
+.pagina-verde {
+    background: linear-gradient(#e8f5e8, #d4f5d4);
+}
+
+.pagina-azul {
+    background: linear-gradient(#e8f0f8, #d4e4f5);
+}
+</style>
+</head>
+
+<body>
+
+<!-- TELA 1 -->
+<div id="tela1" class="tela ativa">
+    <div class="lua"></div>
+    <h1>Seja bem vinda ao diário:<br>O dia que eu te conheci</h1>
+    <button class="botao" onclick="tela(2)">receber amor</button>
+</div>
+
+<!-- TELA 2 -->
+<div id="tela2" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 31 de Outubro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Não sabemos o que a vida guarda para nós, mas sei o que eu gostaria que ela tuviera guardado pra mim...</p>
+            <p>São exatamente 00:31 da noite, e acabei de chegar de uma festa de Halloween. Estou exausto.</p>
+            <p>Porém, hoje estava observando ao meu redor, e uma garota bem diferente das outras me chamou atenção. Não falei com ela, nem consegui ver o rosto dela direito.</p>
+            <p>Ela estava pintada de verde HAHAHAHA! 🟢</p>
+            <p>E com uma roupa <strong>maravilhosa</strong> de Shrek... mas ela pareceu <strong>incrível</strong>.</p>
+            <p>Lembro de olhar ela de longe e pensar: "Eu preciso conhecê-la ou eu morrerei".</p>
+            <p>Tomara que consiga falar com ela...</p>
+            <p><strong>Boa noite.</strong> 🌙</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(1)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(3)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 3 -->
+<div id="tela3" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 03 de Novembro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Já fazem alguns dias desde a festa e, por incrível que pareça, continuo pensando nela. Eu realmente achei que isso passaria rápido. Mas dessa vez parece diferente.</p>
+            <p>Hoje, enquanto estava voltando para casa, me peguei olhando para as pessoas na rua e imaginando se ela poderia estar em algum lugar por ali.</p>
+            <p>O pior é que não tenho quase nenhuma informação sobre ela. Tudo o que eu sei é que ela estava fantasiada de Shrek e pintada de verde.</p>
+            <p>Passei boa parte da tarde tentando lembrar do momento em que a vi. Quanto mais penso, mais percebo que não foi apenas a fantasia ou a aparência. Tinha alguma coisa diferente nela.</p>
+            <p>Uma sensação estranha de familiaridade, como se eu já a conhecesse de algum lugar.</p>
+            <p>Talvez eu esteja viajando demais. Mas eu realmente gostaria de encontrá-la de novo.</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(2)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(4)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 4 -->
+<div id="tela4" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 06 de Novembro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Hoje aconteceu uma coisa engraçada. Um amigo perguntou por que eu estaba tão distraído. Inventei qualquer desculpa e mudei de assunto.</p>
+            <p>Como eu explicaria que estou pensando em uma garota cujo nome eu nem sei?</p>
+            <p>Enquanto tentava estudar hoje, minha mente voltava para a mesma pergunta: <strong>quem é ela?</strong></p>
+            <p>Será que ela mora perto daqui?</p>
+            <p>Será que estuda na mesma cidade?</p>
+            <p>É estranho como uma pessoa pode ocupar tanto espaço nos pensamentos sem sequer saber disso.</p>
+            <p>Mas ainda existe uma pequena esperança dentro de mim dizendo que talvez o universo esteja preparando outro encontro.</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(3)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(5)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 5 -->
+<div id="tela5" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 10 de Novembro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Hoje sonhei com ela.</p>
+            <p>Não foi nada muito específico. Na verdade, eu nem consegui ver claramente o rosto dela no sonho. Mas eu sabia que era ela.</p>
+            <p>Acordei com aquela sensação estranha de quando um sonho parece real demais.</p>
+            <p>Passei o resto do dia pensando nisso.</p>
+            <p>Talvez eu esteja ficando obcecado.</p>
+            <p>Ou talvez eu simplesmente tenha encontrado alguém que despertou uma curiosidade genuína em mim.</p>
+            <p>A verdade é que, pela primeira vez em muito tempo, sinto aquela ansiedade boa de não saber o que vai acontecer.</p>
+            <p>E eu gosto disso.</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(4)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(6)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 6 -->
+<div id="tela6" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 14 de Novembro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Hoje eu estava olhando para o céu à noite.</p>
+            <p>A Lua estava enorme.</p>
+            <p>Fiquei imaginando quantas pessoas estavam olhando para ela naquele mesmo momento.</p>
+            <p>Talvez ela também estivesse.</p>
+            <p>Talvez estivéssemos olhando para o mesmo céu sem fazer ideia disso.</p>
+            <p>Eu sei que parece bobo escrever essas coisas, mas gosto desse pensamento.</p>
+            <p>De alguma forma me faz sentir menos distante dela.</p>
+            <p>Ainda não sei quem ela é.</p>
+            <p>Mas sinto que um dia vou descobrir.</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(5)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(7)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 7 -->
+<div id="tela7" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 20 de Novembro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Hoje percebi que já não penso nela apenas por curiosidade.</p>
+            <p>Acho que comecei a admirar a ideia dela.</p>
+            <p>E isso me assusta um pouco.</p>
+            <p>Porque pessoas reais são diferentes das versões que criamos na nossa cabeça.</p>
+            <p>Talvez ela seja completamente diferente do que imagino.</p>
+            <p>Talvez seja mais engraçada.</p>
+            <p>Talvez seja mais incrível.</p>
+            <p>Ou talvez seja apenas uma garota normal vivendo a própria vida.</p>
+            <p>Mesmo assim, quero descobrir.</p>
+            <p>E eu quero conhecer de verdade.</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(6)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(8)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 8 -->
+<div id="tela8" class="tela">
+    <div class="pagina">
+        <div class="data">✨ Dia 27 de Novembro ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Faz quase um mês desde aquela festa.</p>
+            <p>Quase um mês.</p>
+            <p>E eu continuo escrevendo sobre a mesma garota.</p>
+            <p>Se alguém lesse essas páginas probablemente acharia que eu estou maluco.</p>
+            <p>Talvez eu esteja um pouco.</p>
+            <p>Mas también acho que algumas pessoas aparecem na nossa vida por um motivo.</p>
+            <p>Ainda não sei qual é o motivo dela.</p>
+            <p>Mas pela primeira vez em muito tempo eu sinto que alguma coisa importante está prestes a começar.</p>
+            <p>Se existir uma mínima chance de encontrá-la novamente, eu quero estar pronto.</p>
+            <p>Vou até ela. Vou dizer "oi".</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(7)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(9)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 9 -->
+<div id="tela9" class="tela">
+    <div class="pagina pagina-verde">
+        <div class="data">✨ 09 de Novembro de 2025 ✨</div>
+        <div class="texto">
+            <p>Querido diário,</p>
+            <p>Hoje faz exatamente um ano desde que vi aquela garota pela primeira vez.</p>
+            <p>Hoje subi a serra para Guaramiranga com a minha família e, durante a viagem, acabei lembrando daquela noite de Halloween.</p>
+            <p>É estranho pensar que já se passou um ano desde então.</p>
+            <p>Naquela noite eu estaba em Guaramiranga mesmo, lembro que comi uma pizza bem ruim durante o passeio.</p>
+            <p>Mas tudo mudou quando eu saí para caminhar pelas ruas da cidade.</p>
+            <p><strong>Foi ali que eu a vi.</strong></p>
+            <p>E hoje, exatamente um ano depois, aconteceu algo que eu nunca imaginei: eu a encontrei novamente.</p>
+            <p>No começo achei que estaba vendo coisas, mas era ela, sem dúvida nenhuma.</p>
+            <p>Ela estaba olhando ao redor quando me viu, e alguns segundos depois acenou para mim.</p>
+            <p>Eu acenei de volta e então ela começou a caminhar na minha direção.</p>
+            <p>Nessa hora eu fiquei nervoso de verdade.</p>
+            <p>Enquanto ela se aproximava, percebi que ela era ainda mais bonita do que eu me lembrava.</p>
+            <p>O sorriso dela era lindo e ela parecia ter a mesma energia que me chamou atenção naquela noite.</p>
+            <p>Quando ela falou comigo pela primeira vez, eu ficou alguns segundos sem saber o que responder.</p>
+            <p>A voz dela era muito bonita e transmitia uma calma que eu não sei explicar.</p>
+            <p>Conversamos por alguns minutos, falamos sobre coisas simples, mas para mim aquilo já era suficiente.</p>
+            <p>O problema é que, justamente quando eu estava criando coragem para convidá-la para tomar um chocolate quente comigo, o pai dela a chamou.</p>
+            <p>Ela se despediu e foi embora.</p>
+            <p>Passei o resto do dia pensando naquilo.</p>
+            <p>Mas o mais engraçado de tudo é que, depois de um ano inteiro pensando nela...</p>
+            <p><strong>eu ainda não sabia o nome dela.</strong></p>
+            <p>Aparentemente eu continuo tão atrapalhado quanto era um ano atrás.</p>
+        </div>
+    </div>
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(8)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(10)">Próxima →</button>
+    </div>
+</div>
+
+<!-- TELA 10 -->
+<!-- DIA 14 MAIO 2026 -->
+<div id="tela10" class="tela">
+    <div class="pagina pagina-azul">
+
+        <div class="data">✨ Dia 14 de Maio de 2026 ✨</div>
+
+        <div class="texto">
+
+            <p>Dia 14 de maio de 2026.</p>
+
+            <p>Querido diário,</p>
+
+            <p>Hoje fiz uma viagem para o Centro Cearense de Idiomas de Maracanaú. Foi um dia bem diferente do normal. Assim que chegamos, tive a oportunidade de conhecer várias salas temáticas, incluindo as de Libras, Inglês e Espanhol. Também toquei violão, visitei salas de jogos e passeei com meus amigos por praticamente toda a instituição. Foi um daqueles dias em que o tempo passa rápido sem que a gente perceba.</p>
+
+            <p>Quando voltamos durante a tarde, já não havia mais tempo para recuperar minha aula de inglês. Por isso, resolvi ficar na turma da noite para fazer a recuperação naquele mesmo dia. Eu imaginava que seria apenas mais uma aula comum.</p>
+
+            <p>Mas, por ironia do destino, ela estava lá.</p>
+
+            <p>Aquela garota cujo nome eu ainda não sabia.</p>
+
+            <p>Com aquele jeito único de ser, ela veio falar comigo. Conversamos um pouco antes da aula começar e depois assistimos à maior parte da aula sem trocar muitas palavras. Mesmo assim, eu estava feliz só por estar ali.</p>
+
+            <p>Em determinado momento, aconteceu uma das situações mais aleatórias que já vivi. Ela pegou um saco plástico e disse, com toda a convicção do mundo:</p>
+
+            <p>— O meu saco é o melhor.</p>
+
+            <p>Logo em seguida, me entregou o saco. Eu ri e respondi:</p>
+
+            <p>— Tenho um desse em casa. O meu é melhor.</p>
+
+            <p>Ela negou imediatamente e insistiu que o dela era superior. Ficamos discutindo sobre qual saco plástico era melhor por cerca de três minutos. Uma conversa completamente sem sentido, mas que conseguiu me arrancar várias risadas.</p>
+
+            <p>Pouco tempo depois, ela disse que precisava ir embora. Foi então que finalmente tomei coragem para fazer algo que eu deveria ter feito muito antes: pedi o Instagram dela.</p>
+
+            <p>Meu plano era anotar em algum lugar, talvez até no braço, mas, como era de se esperar, ela foi muito mais inteligente do que eu. Pegou o celular, pediu o meu Instagram e começou a me seguir na mesma hora.</p>
+
+            <p>Quando cheguei em casa, percebi que não fazia ideia de como iniciar uma conversa. Fiquei pensando em alguma mensagem inteligente, interessante ou criativa. No fim das contas, fiz o que qualquer pessoa normal definitivamente não faria.</p>
+
+            <p>Tirei uma foto do meu próprio saco plástico e mandei para ela com a mensagem:</p>
+
+            <p>"o meu é melhor"</p>
+
+            <p>E foi assim que, depois de tanto tempo, finalmente comecei a conversar com a garota que havia ocupado meus pensamentos e aparecido nos meus melhores sonhos durante todos aqueles meses.</p>
+
+        </div>
+    </div>
+
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(9)">← Voltar</button>
+        <button class="btn-nav prox" onclick="tela(11)">Próxima →</button>
+    </div>
+</div>
+<!-- DIA 21 DE MAIO -->
+<div id="tela11" class="tela">
+    <div class="pagina pagina-azul">
+
+        <div class="data">✨ Dia 21 de Maio ✨</div>
+
+        <div class="texto">
+
+            <p>Querido diário,</p>
+
+            <p>Hoje são exatamente 21 de maio e eu continuo conversando com a garota que ocupou um hotel em meus pensamentos.</p>
+
+            <p>É estranho pensar nisso… porque, mesmo conversando tão pouco, sinto uma conexão tão grande, quase impossível de explicar. Um tipo de conforto que eu não esperava sentir tão rápido por alguém.</p>
+
+            <p>Ela não precisa fazer nada extraordinário para isso acontecer. Só a presença dela, mesmo que seja em mensagens simples, já muda completamente o meu estado de espírito. É como se o mundo ficasse mais leve quando ela aparece.</p>
+
+            <p>Às vezes eu me pego relendo as conversas sem motivo nenhum, só porque me faz bem. Não é sobre o conteúdo em si, mas sobre a sensação que ela deixa. Aquela sensação de paz misturada com curiosidade, como se sempre tivesse algo a mais por trás de cada palavra.</p>
+
+            <p>Eu ainda fico pensando em como isso começou de forma tão aleatória. Uma festa, um encontro inesperado, uma conversa simples… e agora aqui estou eu, escrevendo sobre alguém que mal entrou na minha vida e já parece tão importante.</p>
+
+            <p>O mais estranho é que não existe pressa. Eu não sinto necessidade de entender tudo ou de forçar alguma coisa. Só quero que continue acontecendo naturalmente, do jeito que está sendo.</p>
+
+            <p>Talvez seja isso que me assuste um pouco. Porque normalmente eu entendo quando algo está começando a significar algo pra mim, mas dessa vez simplesmente aconteceu. Sem aviso, sem explicação.</p>
+
+            <p>Mas ao mesmo tempo, é bonito. Bonito sentir algo leve assim, sem peso, sem complicação. Só uma presença que faz bem.</p>
+
+            <p>E mesmo sem saber exatamente onde isso vai dar, eu gosto de estar vivendo isso. Gosto da sensação de esperar uma mensagem dela. Gosto do jeito como pequenas conversas viram grandes pensamentos na minha cabeça.</p>
+
+            <p>No fim, acho que é isso que mais me chama atenção: ela não precisa fazer esforço nenhum para ocupar meus pensamentos. Ela simplesmente ocupa.</p>
+
+            <p>E talvez, diário… isso diga mais do que qualquer outra coisa.</p>
+
+        </div>
+    </div>
+
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(10)">← Voltar</button>
+         <button class="btn-nav prox" onclick="tela(12)">Próxima →</button>
+    </div>
+</div>
+<!-- TELA 11 -->
+<!-- PÁGINA 12 - 10 COISAS QUE EU MAIS AMO EM VOCÊ -->
+<div id="tela12" class="tela">
+    <div class="pagina pagina-verde">
+
+        <div class="data">✨ 10 coisas que eu mais amo em você ✨</div>
+
+        <div class="texto">
+
+            <p>10 coisas que eu mais amo em você</p>
+
+            <p>Eu nunca soube exatamente como explicar o que você causa em mim, mas se eu tivesse que tentar, começaria por coisas simples — aquelas que parecem pequenas, mas que, na verdade, dizem tudo.</p>
+
+            <p>O primeiro detalhe que sempre me chama atenção é a sua voz. Não importa o assunto, mesmo nas conversas mais aleatórias, ela tem algo que prende. É calma, leve, e ao mesmo tempo marcante. Às vezes eu nem lembro exatamente do que você falou, mas lembro perfeitamente do jeito como falou. Isso fica na cabeça de um jeito estranho, mas bom.</p>
+
+            <p>E o seu sorriso… é impossível não falar dele. Ele não parece ensaiado, não parece forçado. Ele simplesmente acontece, e quando acontece, muda o ambiente. Tem algo nele que deixa tudo mais leve, como se por alguns segundos nada mais importasse além daquele momento.</p>
+
+            <p>O seu humor também é uma das coisas que mais me faz gostar de conversar com você. É estranho como a gente consegue rir das coisas mais aleatórias possíveis, como se o mundo lá fora nem existisse. Com você, não existe aquele esforço pra conversar — tudo simplesmente flui. E isso é raro.</p>
+
+            <p>Você tem um jeito divertido de ser que não parece planejado. Você só… é assim. E isso torna tudo mais interessante. Até os momentos mais simples acabam virando alguma coisa que eu lembro depois, do nada, sorrindo sozinho.</p>
+
+            <p>Outra coisa que eu gosto em você são seus cabelos claros. Pode parecer detalhe, mas não é. São dessas coisas que acabam virando marca registrada na minha memória. Sempre que penso em você, essa imagem vem junto, como se fosse parte de quem você é.</p>
+
+            <p>E claro, sua beleza. Mas não só aquela que todo mundo vê de primeira. É mais do que isso. É o conjunto. Sua pele, seu sorriso, seu olhar, seu jeito. Tudo junto cria algo que não é só aparência — é presença. E isso faz diferença.</p>
+
+            <p>Também gosto da forma como você conversa. Você fala de um jeito que prende atenção, mesmo quando o assunto não é nada demais. Parece que tudo fica mais interessante quando vem de você. Isso é uma coisa que poucas pessoas conseguem fazer.</p>
+
+            <p>Sua inteligência é outro ponto que eu admiro muito. Não é só sobre estudar ou saber respostas, mas sobre como você enxerga as coisas. Você percebe detalhes, entende situações de um jeito simples, direto, e muitas vezes mais certo do que complicado. Isso é algo que chama atenção sem precisar de esforço.</p>
+
+            <p>E talvez uma das coisas mais importantes: o jeito que você me faz sentir. É estranho explicar isso, mas sua presença muda o meu estado de espírito. Dias comuns ficam melhores, e dias ruins ficam menos pesados. Tem pessoas que passam na nossa vida sem deixar nada… você não é uma delas.</p>
+
+            <p>No fim, o que eu mais amo em você não é uma coisa específica. Não é só sua voz, seu sorriso, seu humor ou qualquer detalhe isolado. É você inteira. O jeito que você existe, o jeito que você fala, o jeito que você ri, o jeito que você simplesmente é.</p>
+
+            <p>E talvez seja exatamente isso que torna tudo tão difícil de explicar — porque não é uma coisa só. É você.</p>
+
+        </div>
+    </div>
+
+    <div class="nav">
+        <button class="btn-nav voltar" onclick="tela(11)">← Voltar</button>
+    </div>
+</div>
+
+<script>
+function tela(n) {
+    let telas = document.querySelectorAll('.tela');
+    telas.forEach(t => t.classList.remove('ativa'));
+    document.getElementById('tela' + n).classList.add('ativa');
+}
+</script>
+
+</body>
+</html>
